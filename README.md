@@ -1,3 +1,5 @@
+> **Consolidated:** this project moved into the private monorepo `Slid-Phi-Labs/agent-rider` at `chamber/` on 2026-12-21. This repository is archived; full history is preserved in the monorepo (see its PROVENANCE.md).
+
 # json-chamber-mcp
 
 [![Audited checks](https://github.com/ceedot-rock/json-chamber-mcp/actions/workflows/audited-checks.yml/badge.svg)](https://github.com/ceedot-rock/json-chamber-mcp/actions/workflows/audited-checks.yml)
